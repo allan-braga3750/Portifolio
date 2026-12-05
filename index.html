@@ -280,7 +280,7 @@ body.play .hud-top,body.play .hud-bot > *{animation:fadein .6s ease 1.4s both}
     <a href="https://www.linkedin.com/in/allanbraga90" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a class="hide-sm" href="mailto:allanbraga90@gmail.com">E-mail</a>
     <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">EN</button>
-    <a class="cta" id="header-wa" href="https://wa.me/5521981818930?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener">WhatsApp ↗</a>
+    <a class="cta" id="header-wa" href="https://wa.me/5521981816581?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener">WhatsApp ↗</a>
   </nav>
 </header>
 
@@ -312,7 +312,7 @@ body.play .hud-top,body.play .hud-bot > *{animation:fadein .6s ease 1.4s both}
         <strong class="pitch" data-i18n="hero_headline">Edição de Reels, anúncios e pós-produção para marcas e criadores.</strong>
         <span class="pitch-sub" data-i18n="hero_sub">5 anos de experiência, mais de 1.000 vídeos entregues e processo direto do bruto à entrega final.</span>
         <div class="hero-ctas">
-          <a class="btn" id="hero-wa" href="https://wa.me/5521981818930?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener" data-i18n="cta_wa_primary">Chamar no WhatsApp ↗</a>
+          <a class="btn" id="hero-wa" href="https://wa.me/5521981816581?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener" data-i18n="cta_wa_primary">Chamar no WhatsApp ↗</a>
           <a class="btn ghost" href="#trabalhos" data-i18n="cta_work_sec">Ver Ads e Reels ↓</a>
         </div>
         <div class="hero-micro">
@@ -379,7 +379,7 @@ body.play .hud-top,body.play .hud-bot > *{animation:fadein .6s ease 1.4s both}
   <h2 class="disp" data-i18n-html="contact_title">Vamos trabalhar<br>juntos.</h2>
   <p data-i18n="contact_sub">Me chame no WhatsApp com o que você precisa e te passo prazo e orçamento ainda hoje.</p>
   <div class="contact-actions">
-    <a class="btn" id="footer-wa" href="https://wa.me/5521981818930?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener" data-i18n="cta_wa_footer">Conversar no WhatsApp ↗</a>
+    <a class="btn" id="footer-wa" href="https://wa.me/5521981816581?text=Oi%20Allan%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20edi%C3%A7%C3%A3o%20de%20Reels%20%2F%20Paid%20Ads." target="_blank" rel="noopener" data-i18n="cta_wa_footer">Conversar no WhatsApp ↗</a>
     <a class="btn ghost" href="https://www.linkedin.com/in/allanbraga90" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a class="btn ghost" href="mailto:allanbraga90@gmail.com?subject=Contato%20via%20Portf%C3%B3lio%20-%20Allan%20Braga">allanbraga90@gmail.com ↗</a>
   </div>
@@ -605,7 +605,7 @@ function openModal(it){
   const waMsg=LANG==='pt'
     ?`Oi Allan, vi o vídeo "${it.c} - ${it.tPt}" no seu portfólio e quero conversar sobre um projeto parecido.`
     :`Hi Allan, I watched "${it.c} - ${it.tEn}" on your portfolio and want to talk about a similar project.`;
-  $('#modal-wa').href='https://wa.me/5521981818930?text='+encodeURIComponent(waMsg);
+  $('#modal-wa').href='https://wa.me/5521981816581?text='+encodeURIComponent(waMsg);
   modal.hidden=false;
   modal.classList.add('open');
   document.body.style.overflow='hidden';
@@ -674,7 +674,7 @@ function applyLang(lang){
   $('#lang-toggle').textContent=lang==='pt'?'EN':'PT';
   $$('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k])el.textContent=t[k]});
   $$('[data-i18n-html]').forEach(el=>{const k=el.dataset.i18nHtml;if(t[k])el.innerHTML=t[k]});
-  const waHref='https://wa.me/5521981818930?text='+encodeURIComponent(t.wa_text);
+  const waHref='https://wa.me/5521981816581?text='+encodeURIComponent(t.wa_text);
   ['#header-wa','#hero-wa','#footer-wa'].forEach(id=>{const el=$(id);if(el)el.href=waHref});
   allCards.forEach(a=>{
     const it=a._item;
